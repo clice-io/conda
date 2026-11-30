@@ -319,6 +319,21 @@
    "subdir": "win-arm64",
    "timestamp": 1795394812903,
    "version": "23.1.5.3"
+  },
+  "xclang-23.1.6.1-h5667933_0.conda": {
+   "arch": "arm64",
+   "build": "h5667933_0",
+   "build_number": 0,
+   "depends": [],
+   "license": "Apache-2.0 WITH LLVM-exception AND LGPL-2.1-or-later AND GPL-2.0-only WITH Linux-syscall-note AND MPL-2.0 AND ZPL-2.1 AND MIT AND Zlib AND BSD-3-Clause",
+   "md5": "70591342f61d29b10772778ee2746e4a",
+   "name": "xclang",
+   "platform": "win",
+   "sha256": "0598577fb185b270254ad6dae93594bb4df16e824476bfce0804203f623f7254",
+   "size": 105059373,
+   "subdir": "win-arm64",
+   "timestamp": 1796009613664,
+   "version": "23.1.6.1"
   }
  },
  "repodata_version": 2
