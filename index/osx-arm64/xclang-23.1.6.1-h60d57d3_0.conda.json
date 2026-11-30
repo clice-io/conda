@@ -1,0 +1,15 @@
+{
+ "arch": "arm64",
+ "build": "h60d57d3_0",
+ "build_number": 0,
+ "depends": [],
+ "license": "Apache-2.0 WITH LLVM-exception AND LGPL-2.1-or-later AND GPL-2.0-only WITH Linux-syscall-note AND MPL-2.0 AND ZPL-2.1 AND MIT AND Zlib AND BSD-3-Clause",
+ "md5": "3bbe7bebac720c997877e75e1605cfc7",
+ "name": "xclang",
+ "platform": "osx",
+ "sha256": "311bde876a0988407270086c5c01e070eb25b80a32a3c91975d08f26202bdc04",
+ "size": 102333747,
+ "subdir": "osx-arm64",
+ "timestamp": 1796009612448,
+ "version": "23.1.6.1"
+}
