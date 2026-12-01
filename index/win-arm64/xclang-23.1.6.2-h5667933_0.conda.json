@@ -1,0 +1,15 @@
+{
+ "arch": "arm64",
+ "build": "h5667933_0",
+ "build_number": 0,
+ "depends": [],
+ "license": "Apache-2.0 WITH LLVM-exception AND LGPL-2.1-or-later AND GPL-2.0-only WITH Linux-syscall-note AND MPL-2.0 AND ZPL-2.1 AND MIT AND Zlib AND BSD-3-Clause",
+ "md5": "3f4057afbd94f1a6409fa3edbc5357dd",
+ "name": "xclang",
+ "platform": "win",
+ "sha256": "eea812f46a2f991ad016bbe5afdab1bd30206f33b161ffe1ef8c751345187da8",
+ "size": 105051065,
+ "subdir": "win-arm64",
+ "timestamp": 1796137306338,
+ "version": "23.1.6.2"
+}
