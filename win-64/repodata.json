@@ -349,6 +349,21 @@
    "subdir": "win-64",
    "timestamp": 1796137315665,
    "version": "23.1.6.2"
+  },
+  "xclang-23.1.7.1-h9490d1a_0.conda": {
+   "arch": "x86_64",
+   "build": "h9490d1a_0",
+   "build_number": 0,
+   "depends": [],
+   "license": "Apache-2.0 WITH LLVM-exception AND LGPL-2.1-or-later AND GPL-2.0-only WITH Linux-syscall-note AND MPL-2.0 AND ZPL-2.1 AND MIT AND Zlib AND BSD-3-Clause",
+   "md5": "5e8b2a52621049b8226a3b4df82f374e",
+   "name": "xclang",
+   "platform": "win",
+   "sha256": "96f82a5cbd316ae5d3127b261fa4a042f8be52caf7dc907ab0b59668ba757e44",
+   "size": 109432874,
+   "subdir": "win-64",
+   "timestamp": 1796613636203,
+   "version": "23.1.7.1"
   }
  },
  "repodata_version": 2

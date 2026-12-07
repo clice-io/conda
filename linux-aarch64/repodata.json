@@ -349,6 +349,21 @@
    "subdir": "linux-aarch64",
    "timestamp": 1796137303729,
    "version": "23.1.6.2"
+  },
+  "xclang-23.1.7.1-he8cfe8b_0.conda": {
+   "arch": "aarch64",
+   "build": "he8cfe8b_0",
+   "build_number": 0,
+   "depends": [],
+   "license": "Apache-2.0 WITH LLVM-exception AND LGPL-2.1-or-later AND GPL-2.0-only WITH Linux-syscall-note AND MPL-2.0 AND ZPL-2.1 AND MIT AND Zlib AND BSD-3-Clause",
+   "md5": "a8492f62b1f0cb8486135b67ac6f5481",
+   "name": "xclang",
+   "platform": "linux",
+   "sha256": "153904ff407b910964428cad0a98e10077787d39084fcc5e25aab6c9fe71a9fd",
+   "size": 105785536,
+   "subdir": "linux-aarch64",
+   "timestamp": 1796613636898,
+   "version": "23.1.7.1"
   }
  },
  "repodata_version": 2
