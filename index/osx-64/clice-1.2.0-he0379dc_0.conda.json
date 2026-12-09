@@ -1,0 +1,17 @@
+{
+ "arch": "x86_64",
+ "build": "he0379dc_0",
+ "build_number": 0,
+ "depends": [
+  "__osx >=13.0"
+ ],
+ "license": "Apache-2.0",
+ "md5": "a568c1aea3e4d6cc61386efe6d1e43f5",
+ "name": "clice",
+ "platform": "osx",
+ "sha256": "d3fc765b5ba1f6d16c7f608d05b7a78f95346bedf7099e35ea691cc0f370df68",
+ "size": 21230279,
+ "subdir": "osx-64",
+ "timestamp": 1796831751806,
+ "version": "1.2.0"
+}

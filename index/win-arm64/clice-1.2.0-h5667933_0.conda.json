@@ -1,0 +1,15 @@
+{
+ "arch": "arm64",
+ "build": "h5667933_0",
+ "build_number": 0,
+ "depends": [],
+ "license": "Apache-2.0",
+ "md5": "24ff502f4e91433c0b115e085c920c80",
+ "name": "clice",
+ "platform": "win",
+ "sha256": "b2cf59ca0e98faa0f8f977f4ae79d1a0cd302d966c9204eac05351f83b40ac6f",
+ "size": 21796317,
+ "subdir": "win-arm64",
+ "timestamp": 1796831836214,
+ "version": "1.2.0"
+}
