@@ -5,6 +5,23 @@
  },
  "packages": {},
  "packages.conda": {
+  "clice-1.2.0-h7bd4480_0.conda": {
+   "arch": "aarch64",
+   "build": "h7bd4480_0",
+   "build_number": 0,
+   "depends": [
+    "__glibc >=2.17"
+   ],
+   "license": "Apache-2.0",
+   "md5": "5a2f83bba50273437536f0f77989755d",
+   "name": "clice",
+   "platform": "linux",
+   "sha256": "ff00f1f5893c79526b0cf081ea61f34a822b3854336de5e74a504a55b8ad81c8",
+   "size": 21335595,
+   "subdir": "linux-aarch64",
+   "timestamp": 1796831752547,
+   "version": "1.2.0"
+  },
   "xclang-23.1.2.1-he8cfe8b_1.conda": {
    "arch": "aarch64",
    "build": "he8cfe8b_1",
