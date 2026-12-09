@@ -1,12 +1,17 @@
 # conda
 
-The conda channel for [clice](https://github.com/clice-io/clice): toolchain
-packages we build ourselves and do not publish to conda-forge, starting with
-[xclang](https://github.com/clice-io/xclang).
+The conda channel for [clice](https://github.com/clice-io/clice): stable
+`clice` releases and toolchain packages we build ourselves and do not publish
+to conda-forge, such as [xclang](https://github.com/clice-io/xclang).
 
 ```toml
 [workspace]
 channels = ["conda-forge", "https://conda.clice.io"]
+```
+
+```shell
+pixi global install -c https://conda.clice.io clice
+conda install -c https://conda.clice.io clice
 ```
 
 Needs pixi >= 0.40, conda >= 24.5 or mamba >= 2.0.
