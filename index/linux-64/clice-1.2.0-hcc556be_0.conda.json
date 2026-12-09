@@ -1,0 +1,17 @@
+{
+ "arch": "x86_64",
+ "build": "hcc556be_0",
+ "build_number": 0,
+ "depends": [
+  "__glibc >=2.17"
+ ],
+ "license": "Apache-2.0",
+ "md5": "e6e32e8a48c8fec1b1aaa0ec995f510d",
+ "name": "clice",
+ "platform": "linux",
+ "sha256": "eedea2da3cf141589954f5e21f9ef33cafbfa835af52da7ccff529d00264e390",
+ "size": 22005412,
+ "subdir": "linux-64",
+ "timestamp": 1796831748953,
+ "version": "1.2.0"
+}

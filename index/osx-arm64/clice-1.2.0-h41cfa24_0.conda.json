@@ -1,0 +1,17 @@
+{
+ "arch": "arm64",
+ "build": "h41cfa24_0",
+ "build_number": 0,
+ "depends": [
+  "__osx >=13.0"
+ ],
+ "license": "Apache-2.0",
+ "md5": "aa7a324b6da816f283c116109ccb0b36",
+ "name": "clice",
+ "platform": "osx",
+ "sha256": "08c248cbf920c335ef123351f6b3262d98a4c40533c04153e54e87b459822c3e",
+ "size": 20027380,
+ "subdir": "osx-arm64",
+ "timestamp": 1796831752289,
+ "version": "1.2.0"
+}
