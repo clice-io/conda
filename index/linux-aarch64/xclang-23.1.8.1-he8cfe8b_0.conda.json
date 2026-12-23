@@ -1,0 +1,15 @@
+{
+ "arch": "aarch64",
+ "build": "he8cfe8b_0",
+ "build_number": 0,
+ "depends": [],
+ "license": "Apache-2.0 WITH LLVM-exception AND LGPL-2.1-or-later AND GPL-2.0-only WITH Linux-syscall-note AND MPL-2.0 AND ZPL-2.1 AND MIT AND Zlib AND BSD-3-Clause",
+ "md5": "08bd53f388575787ced01c37de819172",
+ "name": "xclang",
+ "platform": "linux",
+ "sha256": "f24f685c571b339563e396d258f31878237fa7a8fd69dc98cc905e31d8d837c0",
+ "size": 105899970,
+ "subdir": "linux-aarch64",
+ "timestamp": 1798059119814,
+ "version": "23.1.8.1"
+}
