@@ -340,6 +340,20 @@
    "subdir": "noarch",
    "timestamp": 1796613938760,
    "version": "23.1.7.1"
+  },
+  "llvm-option-inc-23.1.8.1-h4616a5c_0.conda": {
+   "build": "h4616a5c_0",
+   "build_number": 0,
+   "depends": [],
+   "license": "Apache-2.0 WITH LLVM-exception",
+   "md5": "71552adb547804714f9632c2c4893840",
+   "name": "llvm-option-inc",
+   "noarch": "generic",
+   "sha256": "f6dc363dc4a4262beb02adb2a62ba18427565d528cce72960d37d804cc17f810",
+   "size": 180875,
+   "subdir": "noarch",
+   "timestamp": 1798059465294,
+   "version": "23.1.8.1"
   }
  },
  "repodata_version": 2
