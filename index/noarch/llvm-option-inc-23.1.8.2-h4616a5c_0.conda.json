@@ -1,0 +1,14 @@
+{
+ "build": "h4616a5c_0",
+ "build_number": 0,
+ "depends": [],
+ "license": "Apache-2.0 WITH LLVM-exception",
+ "md5": "555d7f8ac0f4e579a321bddf42511dbb",
+ "name": "llvm-option-inc",
+ "noarch": "generic",
+ "sha256": "640285e56261d5e978865df042fbda40ebc865f74b1bf6b3571802f0b7c1c71a",
+ "size": 180915,
+ "subdir": "noarch",
+ "timestamp": 1798383899526,
+ "version": "23.1.8.2"
+}
