@@ -396,6 +396,21 @@
    "subdir": "osx-arm64",
    "timestamp": 1798059123190,
    "version": "23.1.8.1"
+  },
+  "xclang-23.1.8.2-h60d57d3_0.conda": {
+   "arch": "arm64",
+   "build": "h60d57d3_0",
+   "build_number": 0,
+   "depends": [],
+   "license": "Apache-2.0 WITH LLVM-exception AND LGPL-2.1-or-later AND GPL-2.0-only WITH Linux-syscall-note AND MPL-2.0 AND ZPL-2.1 AND MIT AND Zlib AND BSD-3-Clause",
+   "md5": "ec3997d6a72c28a4887bf408eca9a806",
+   "name": "xclang",
+   "platform": "osx",
+   "sha256": "bcae0cf59370dbd9e784f28d3934af8d6be9ae9204f441abd7886968780b8ee5",
+   "size": 102333523,
+   "subdir": "osx-arm64",
+   "timestamp": 1798383557880,
+   "version": "23.1.8.2"
   }
  },
  "repodata_version": 2
